@@ -1,0 +1,11 @@
+{
+  "name": "claude-knowledge-graph",
+  "version": "1.0.0",
+  "license": "MIT",
+  "bin": {
+    "claude-knowledge-graph": "./setup.cjs"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
